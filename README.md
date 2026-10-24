@@ -147,3 +147,20 @@ skipped unless the weights are already cached. Prime them with:
 ```bash
 uv run python -c "from vsr.weights import ensure_interpolation_weights as e; e()"
 ```
+
+
+
+## Paper and Citation
+The full paper is available at [arXiv](https://arxiv.org/abs/2610.13179). 
+You can cite using the BibTeX below.
+```
+@misc{panaretou2026highthroughputgenerativevideosuperresolution,
+      title={High-Throughput Generative Video Super-Resolution on a Single Consumer GPU}, 
+      author={Georgios Panaretou and Sotirios Chatzis},
+      year={2026},
+      eprint={2610.13179},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2610.13179}, 
+}
+```
