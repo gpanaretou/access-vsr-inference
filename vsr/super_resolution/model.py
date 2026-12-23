@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# Adapted from AdcSR (https://github.com/Guaishou74851/AdcSR), model.py.
+# Modified by Georgios Panaretou for this project. See NOTICE.
+
 """Architecture surgery for the AdcSR-style pruned SD-2.1 UNet + half-decoder.
 
 The surgery below (pruning to 75% channels, stripping time embeddings and

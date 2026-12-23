@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# Adapted from AdcSR (https://github.com/Guaishou74851/AdcSR), forward.py.
+# Modified by Georgios Panaretou for this project. See NOTICE.
+
 """
 Code taken from https://github.com/Guaishou74851/AdcSR/blob/main/forward.py
 """

@@ -153,7 +153,7 @@ uv run python -c "from vsr.weights import ensure_interpolation_weights as e; e()
 ## Paper and Citation
 The full paper is available at [arXiv](https://arxiv.org/abs/2610.13179). 
 You can cite using the BibTeX below.
-```
+```bibtex
 @misc{panaretou2026highthroughputgenerativevideosuperresolution,
       title={High-Throughput Generative Video Super-Resolution on a Single Consumer GPU}, 
       author={Georgios Panaretou and Sotirios Chatzis},
@@ -164,3 +164,20 @@ You can cite using the BibTeX below.
       url={https://arxiv.org/abs/2610.13179}, 
 }
 ```
+
+## License
+
+This project is licensed under the
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+(CC BY-NC-SA 4.0). See [`LICENSE`](LICENSE).
+
+It includes code adapted from third-party projects, and that code stays under
+its original license:
+
+| Component | Files | License |
+|---|---|---|
+| [AdcSR](https://github.com/Guaishou74851/AdcSR) | `vsr/super_resolution/forward.py`, `vsr/super_resolution/model.py` | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| [Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | `vsr/interpolation/rife/*.py` | [MIT](LICENSES/MIT.txt) |
+
+Model weights are not part of this repository. They are downloaded at run time
+and are subject to their own licenses. See [`NOTICE`](NOTICE) for details.

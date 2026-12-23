@@ -3,6 +3,8 @@ name = "access-vsr-inference"
 version = "0.1.0"
 description = "Video super-resolution inference: single-step diffusion SR with RIFE keyframe interpolation"
 readme = "README.md"
+license = "CC-BY-NC-SA-4.0 AND Apache-2.0 AND MIT"
+license-files = ["LICENSE", "LICENSES/*", "NOTICE"]
 requires-python = ">=3.12"
 dependencies = [
     "torch>=2.1",
@@ -27,7 +29,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]

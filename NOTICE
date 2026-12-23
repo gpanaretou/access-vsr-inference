@@ -1,0 +1,42 @@
+access-vsr-inference
+Copyright (c) 2026 Georgios Panaretou
+
+Except where noted below, this project is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0). See LICENSE, or
+https://creativecommons.org/licenses/by-nc-sa/4.0/.
+
+-------------------------------------------------------------------------------
+Third-party code
+-------------------------------------------------------------------------------
+
+This project includes code adapted from the projects below. Those files are
+NOT licensed under CC BY-NC-SA 4.0: they remain under their original licenses,
+whose full texts are in the LICENSES/ directory. Each file carries an SPDX
+header naming its license.
+
+AdcSR
+  https://github.com/Guaishou74851/AdcSR
+  License: Apache License 2.0 (LICENSES/Apache-2.0.txt)
+  Files (modified from the upstream forward.py and model.py):
+    vsr/super_resolution/forward.py
+    vsr/super_resolution/model.py
+
+Practical-RIFE
+  https://github.com/hzwer/Practical-RIFE
+  Copyright (c) 2021 hzwer
+  License: MIT (LICENSES/MIT.txt)
+  Files (modified from the upstream train_log/IFNet_HDv3.py,
+  train_log/RIFE_HDv3.py and model/warplayer.py):
+    vsr/interpolation/rife/ifnet.py
+    vsr/interpolation/rife/model.py
+    vsr/interpolation/rife/warp.py
+
+-------------------------------------------------------------------------------
+Model weights
+-------------------------------------------------------------------------------
+
+No model weights are distributed with this source code. They are downloaded at
+run time from the Hugging Face Hub and are subject to their own licenses,
+including those of the upstream AdcSR and Practical-RIFE releases and, for the
+base Stable Diffusion 2.1 UNet, the CreativeML Open RAIL++-M License.

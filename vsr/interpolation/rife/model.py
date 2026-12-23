@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2021 hzwer
+# Adapted from Practical-RIFE (https://github.com/hzwer/Practical-RIFE), train_log/RIFE_HDv3.py.
+# Modified by Georgios Panaretou for this project. See NOTICE.
+
 """Inference-only RIFE wrapper.
 
 Adapted from Practical-RIFE (train_log/RIFE_HDv3.py) with the optimizer, loss

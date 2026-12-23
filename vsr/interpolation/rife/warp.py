@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2021 hzwer
+# Adapted from Practical-RIFE (https://github.com/hzwer/Practical-RIFE), model/warplayer.py.
+# Modified by Georgios Panaretou for this project. See NOTICE.
+
 """Backward warping by optical flow.
 
 Adapted from Practical-RIFE (model/warplayer.py). The grid cache is keyed on
